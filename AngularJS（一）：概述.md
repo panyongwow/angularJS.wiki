@@ -6,3 +6,5 @@
  <script>
      document.getElementById("div").innerHTML="你好，AngularJS";
  </script>
+
+在这段代码中通过document.getElementById("div")来获取要更改的html元素，随后修改其内容，对于这样的写法我们已经习以为常。如果由于某种原因，要将原来在DIV内显示内容改成在一个文本框内显示内容，那么我们将做如下代码的修改：
