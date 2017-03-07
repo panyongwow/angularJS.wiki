@@ -98,3 +98,5 @@ AngularJS支持HTML元素的事件，其是以指令的形式存在的，譬如n
 
 
 在以上代码中，我们添加了一个按钮，在其内部添加了一个事件指令ng-click，其指向person中的change()方法，而在person中的$scope，其change()方法是更改name和job的值，这样当单击按钮时，div内的姓名与职业将发生改变。
+
+下一讲我们将开始学习AngularJS中对表单的应用和处理。
